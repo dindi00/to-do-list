@@ -1,3 +1,16 @@
 [
-  "need to marathon hack the box"
+  {
+    "title": "need to marathon hack the box",
+    "done": false,
+    "priority": "medium",
+    "due": null,
+    "created": "2025-08-21 20:25:50"
+  },
+  {
+    "title": "need to keep streak and complete htb and tryhackme",
+    "done": false,
+    "priority": "high",
+    "due": "2025-9-4",
+    "created": "2025-08-21 20:26:41"
+  }
 ]
